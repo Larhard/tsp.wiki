@@ -5,7 +5,10 @@ cykl przechodzący przez wszystkie wierzchołki.
 
 #Idea
 
-Zastosujemy tutaj algorytm A\*.
+Zastosujemy tutaj algorytm A\*. Będziemy na kolejkę priorytetową wrzucali pary
+w postaci:
+
+	(oczekiwana_długość_ścieżki, ścieżka_dotychczasowa)
 
 W pierwszym podejściu będziemy szukali cyklu o minimalnej długości w sposób
 zachłanny. Mając już znalezioną ścieżkę znajdziemy wierzchołek najmniej oddalony
