@@ -27,3 +27,5 @@ liczba wierzchołków | średni czas bez optymalizacji | średni czas z optymali
 12                  | 0:00:43.686969                | 0:00:02.872634
 13                  | długo                         | 0:00:05.233327
 14                  | jeszcze dłużej                | 0:00:43.018384
+
+![](https://raw.githubusercontent.com/wiki/Larhard/tsp/tsp_15.png)
