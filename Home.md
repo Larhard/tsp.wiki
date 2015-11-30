@@ -18,6 +18,9 @@ polegającą na znalezieniu sumy długości krawędzi minimalnego drzewa
 rozpinającego na nieodwiedzonych wierzchołkach i dodania jej do naszego
 potencjalnego kosztu nowej ścieżki.
 
+Cykl, który znajdziemy będzie optymalny. Różnica w działaniu tych dwu
+podejść będzie zauważalna w czasie działania.
+
 #Wyniki
 
 Dzięki tej optymalizacji zaobserwowano znaczny wzrost prędkości:
