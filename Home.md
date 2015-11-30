@@ -1,13 +1,22 @@
+#Problem
+
+Mamy n punktów na płaszczyźnie. Chcemy znaleźć minimalny pod względem długości
+cykl przechodzący przez wszystkie wierzchołki.
+
 #Idea
 
-Ideą tego projektu było przetestowanie sprawności algorytmu A\* do rozwiązania
-problemu komiwojażera na płaszczyźnie.
+Zastosujemy tutaj algorytm A\*.
 
-Domyślnie szukamy najkrótszej ścieżki szacując koszt za pomocą sumy długości
-krawędzi dotychczasowych ścieżki + odległość pomiędzy ostatnim wierzchołkiem a
-kolejnym, którego jeszcze nie dodaliśmy. Optymalizacją było dodanie
-heurystycznej strategii, która do kosztu dorzucała jeszcze sumę długości ścieżek
-minimalnego drzewa rozpinającego na pozostałych wierzchołkach.
+W pierwszym podejściu będziemy szukali cyklu o minimalnej długości w sposób
+zachłanny. Mając już znalezioną ścieżkę znajdziemy wierzchołek najmniej oddalony
+od końca naszej ścieżki.
+
+W drugim podejściu zastosujemy heurystykę do wyboru najlepszego wierzchołka
+polegającą na znalezieniu sumy długości krawędzi minimalnego drzewa
+rozpinającego na nieodwiedzonych wierzchołkach i dodania jej do naszego
+potencjalnego kosztu nowej ścieżki.
+
+#Wyniki
 
 Dzięki tej optymalizacji zaobserwowano znaczny wzrost prędkości:
 
