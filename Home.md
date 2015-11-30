@@ -25,3 +25,5 @@ liczba wierzchołków | średni czas bez optymalizacji | średni czas z optymali
 10                  | 0:00:01.415846                | 0:00:00.257894
 11                  | 0:00:08.059838                | 0:00:01.165372
 12                  | 0:00:43.686969                | 0:00:02.872634
+13                  | długo                         | 0:00:05.233327
+14                  | jeszcze dłużej                | 0:00:43.018384
