@@ -7,7 +7,10 @@ cykl przechodzący przez wszystkie wierzchołki.
 
 #Idea
 
-Zastosujemy tutaj algorytm A\*.
+Zastosujemy tutaj algorytm A\*. Będziemy na kolejkę priorytetową wrzucali pary
+w postaci:
+
+	(oczekiwana_długość_ścieżki, ścieżka_dotychczasowa)
 
 W pierwszym podejściu będziemy szukali cyklu o minimalnej długości w sposób
 zachłanny. Mając już znalezioną ścieżkę znajdziemy wierzchołek najmniej oddalony
@@ -41,3 +44,5 @@ liczba wierzchołków | średni czas bez optymalizacji | średni czas z optymali
 12                  | 0:00:43.686969                | 0:00:02.872634
 13                  | długo                         | 0:00:05.233327
 14                  | niemiłosiernie długo          | 0:00:43.018384
+
+![](https://raw.githubusercontent.com/wiki/Larhard/tsp/tsp_15.png)
