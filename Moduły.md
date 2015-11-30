@@ -1,8 +1,10 @@
-#random\_map.py
+#Moduły
+
+##random\_map.py
 
 Generator map losowych. Generuje listę punktów na płaszczyźnie w formacie:
 
-##wyjście
+###wyjście
 
 	n
 	x[1] y[1] # gdzie 0 <= x, y <= 1
@@ -10,11 +12,11 @@ Generator map losowych. Generuje listę punktów na płaszczyźnie w formacie:
 	(...)
 	x[n] y[n]
 
-#plot.py
+##plot.py
 
 Przyjmuje listę punktów i rysuje graficzną reprezentację ścieżki.
 
-##wejście:
+###wejście:
 
 	n
 	x[1] y[1]
@@ -22,13 +24,13 @@ Przyjmuje listę punktów i rysuje graficzną reprezentację ścieżki.
 	(...)
 	x[n] y[n]
 
-#solve.py
+##solve.py
 
 Przyjmuje listę punktów i szuka rozwiązania. Obsługuje różne taktyki
 przeszukiwania wierzchołków. Domyślna taktyka to wybór euklidesowskiego dystansu
 pomiędzy dwoma punktami.
 
-##wejście:
+###wejście:
 
 	n
 	x[1] y[1]
@@ -36,7 +38,7 @@ pomiędzy dwoma punktami.
 	(...)
 	x[n] y[n]
 
-##wyjście:
+###wyjście:
 
 	n+1
 	x[1] y[1]
@@ -45,12 +47,12 @@ pomiędzy dwoma punktami.
 	x[n+1] y[n+1]
 	koszt_ścieżki
 
-#time\_suite.py
+##time\_suite.py
 
 Odpala solve na danym teście i wypisuje czas działania algorytmu wraz z kosztem
 ścieżki.
 
-##wejście:
+###wejście:
 
 	n
 	x[1] y[1]
@@ -58,7 +60,7 @@ Odpala solve na danym teście i wypisuje czas działania algorytmu wraz z koszte
 	(...)
 	x[n] y[n]
 
-##wyjście:
+###wyjście:
 
 	czas_działania
 	koszt_ścieżki
